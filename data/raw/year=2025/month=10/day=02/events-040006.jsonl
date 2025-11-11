@@ -1,0 +1,10 @@
+{"event_id": "c64184ee-b6b6-48bb-b7a4-54e91f13c6b4", "event_ts": "2025-10-02T04:00:03.278910+00:00", "user_id": "u_78", "content_id": "c_19", "action": "save"}
+{"event_id": "38337adc-f984-4773-b1d2-f8c03f36836a", "event_ts": "2025-10-02T04:00:03.280818+00:00", "user_id": "u_94", "content_id": "c_12", "action": "view"}
+{"event_id": "0d72f092-f1e9-4399-821a-9588b8826c5f", "event_ts": "2025-10-02T04:00:03.281184+00:00", "user_id": "u_54", "content_id": "c_18", "action": "save"}
+{"event_id": "beae4e83-71b1-437a-bb89-d1a2331c116e", "event_ts": "2025-10-02T04:00:03.281273+00:00", "user_id": "u_15", "content_id": "c_1", "action": "comment"}
+{"event_id": "fdf97b1f-7bb6-417d-a1fa-069067e060ea", "event_ts": "2025-10-02T04:00:03.281396+00:00", "user_id": "u_34", "content_id": "c_5", "action": "like"}
+{"event_id": "fdbd275b-774c-42ed-bcf0-05b233bbd197", "event_ts": "2025-10-02T04:00:03.281446+00:00", "user_id": "u_75", "content_id": "c_6", "action": "view"}
+{"event_id": "f1401186-c37e-4d08-9dd1-ea74bb065c39", "event_ts": "2025-10-02T04:00:03.281484+00:00", "user_id": "u_47", "content_id": "c_22", "action": "share"}
+{"event_id": "bca25ac1-53d5-452d-a3a6-c2c8ab745dd8", "event_ts": "2025-10-02T04:00:03.281535+00:00", "user_id": "u_85", "content_id": "c_27", "action": "share"}
+{"event_id": "57abb86f-8646-4212-9040-e73411b801fa", "event_ts": "2025-10-02T04:00:03.281587+00:00", "user_id": "u_10", "content_id": "c_1", "action": "view"}
+{"event_id": "dcdf0830-6d12-4b3c-a541-469617c39a4d", "event_ts": "2025-10-02T04:00:03.281623+00:00", "user_id": "u_47", "content_id": "c_27", "action": "share"}
